@@ -1,0 +1,16 @@
+services:
+  ubuntu:
+    build:
+      context: .
+      dockerfile: Dockerfile.ubuntu
+    ports:
+      - "2222:22"
+    hostname: nvim-test-ubuntu
+
+  alpine:
+    build:
+      context: .
+      dockerfile: Dockerfile.alpine
+    ports:
+      - "2223:22"
+    hostname: nvim-test-alpine
